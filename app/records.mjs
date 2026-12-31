@@ -209,4 +209,5 @@ export const records = [
   ["<line-style>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/line-style","1","1","1","18","4","3"],
   ["box-decoration-break","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-decoration-break","130","32","See MDN","130","32","See MDN"],
   ["box-shadow","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-shadow","10","4","5.1","18","4","5"],
+  ["box-sizing","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-sizing","10","29","5.1","18","29","6"],
 ];
