@@ -193,4 +193,5 @@ export const records = [
   [":fullscreen","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:fullscreen","71","64","16.4","71","64","16.4 (partial)"],
   ["<integer>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/integer","1","1","1","18","4","1"],
   ["border-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-style","1","1","1","18","4","1"],
+  ["border-top","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top","1","1","1","18","4","1"],
 ];
