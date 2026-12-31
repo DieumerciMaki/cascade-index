@@ -19,7 +19,7 @@ export default function Dashboard() {
  const matches=records.filter(([name,kind])=>name.toLowerCase().includes(needle)&&(!type||type===kind));
  const size=24;
  const pages=Math.ceil(matches.length/size);
- return <>
+ return <div className="workbench">
    <section className="panel" aria-labelledby="catalog">
      <h2 id="catalog">Compatibility catalog</h2>
      <div className="toolbar" style={{marginTop:16}}>
@@ -51,5 +51,5 @@ export default function Dashboard() {
      </form>
      <p className="result" role="status">{native || "This checks supported syntax in your browser. Rendering can still vary."}</p>
    </section>
- </>;
+ </div>;
 }
