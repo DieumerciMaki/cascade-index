@@ -22,4 +22,5 @@ export const records = [
   ["@charset","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@charset","2","1.5","4","18","4","4"],
   ["<anchor>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/anchor","125","147","26","125","147","26"],
   ["align-self","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-self","29","20","9","29","20","9"],
+  ["alignment-baseline","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/alignment-baseline","1","149","5.1","18","149","5"],
 ];
