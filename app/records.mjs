@@ -81,4 +81,5 @@ export const records = [
   [":child","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Child_combinator","1","1","1","18","4","1"],
   ["@namespace","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@namespace","1","1","1","18","4","1"],
   ["<calc>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/calc","26","16","7","28","16","7"],
+  ["background-origin","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-origin","1","4","3","18","4","1"],
 ];
