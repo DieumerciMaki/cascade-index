@@ -140,4 +140,5 @@ export const records = [
   ["border-end-end-radius","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-end-end-radius","89","66","15","89","66","15"],
   ["border-end-start-radius","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-end-start-radius","89","66","15","89","66","15"],
   ["border-image","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image","16","15","6","18","15","6"],
+  [":enabled","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:enabled","1","1","3.1","18","4","2"],
 ];
