@@ -241,4 +241,5 @@ export const records = [
   ["column-height","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-height","145","Unavailable","Unavailable","145","Unavailable","Unavailable"],
   ["column-rule","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule","50","52","9","50","52","9"],
   [":in-range","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:in-range","10","29","5.1","18","16","5"],
+  ["<overflow>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/overflow_value","1","1","1","18","4","1"],
 ];
