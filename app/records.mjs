@@ -29,4 +29,5 @@ export const records = [
   ["<anchor-size>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/anchor-size","125","147","26","125","147","26"],
   ["anchor-name","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/anchor-name","125","147","26","125","147","26"],
   ["anchor-scope","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/anchor-scope","131","147","26","131","147","26"],
+  ["animation","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation","43","16","9","43","16","9"],
 ];
