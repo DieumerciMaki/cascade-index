@@ -220,4 +220,5 @@ export const records = [
   ["caption-side","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caption-side","1","1","1","18","4","1"],
   ["caret-animation","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caret-animation","140","Unavailable","Unavailable","140","Unavailable","Unavailable"],
   ["caret-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caret-color","57","53","11.1","57","53","11.3"],
+  [":host","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host","54","63","10","54","63","10"],
 ];
