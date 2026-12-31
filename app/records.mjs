@@ -216,4 +216,5 @@ export const records = [
   ["break-before","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-before","50","65","10","50","65","10"],
   ["break-inside","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-inside","50","65","10","50","65","10"],
   [":highlight","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::highlight","105","149","17.2","105","149","17.2"],
+  ["<log>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/log","120","118","15.4","120","118","15.4"],
 ];
