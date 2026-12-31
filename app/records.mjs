@@ -177,4 +177,5 @@ export const records = [
   ["border-left-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left-width","1","1","1","18","4","1"],
   [":focus","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:focus","1","1","1","18","4","1"],
   ["<hypot>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/hypot","120","118","15.4","120","118","15.4"],
+  ["border-radius","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-radius","4","4","5","18","4","4.2"],
 ];
