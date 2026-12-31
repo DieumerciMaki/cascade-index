@@ -240,4 +240,5 @@ export const records = [
   ["column-gap","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-gap","1","1.5","3","18","4","2"],
   ["column-height","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-height","145","Unavailable","Unavailable","145","Unavailable","Unavailable"],
   ["column-rule","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule","50","52","9","50","52","9"],
+  [":in-range","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:in-range","10","29","5.1","18","16","5"],
 ];
