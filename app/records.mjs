@@ -91,4 +91,5 @@ export const records = [
   ["background-repeat","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-repeat","1","1","1","18","4","1"],
   ["background-size","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-size","3","4","5","18","4","4.2"],
   [":column","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::column","135","Unavailable","Unavailable","135","Unavailable","Unavailable"],
+  ["@position-try","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@position-try","125","147","26","125","147","26"],
 ];
