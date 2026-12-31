@@ -62,4 +62,5 @@ export const records = [
   ["appearance","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/appearance","84","80","15.4","84","80","15.4"],
   [":buffering","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:buffering","158","150","15.4","158","150","15.4"],
   ["@import","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@import","1","1","1","18","4","1"],
+  ["<attr>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/attr","2","1","3.1","18","4","2"],
 ];
