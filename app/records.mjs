@@ -181,4 +181,5 @@ export const records = [
   ["border-right","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right","1","1","1","18","4","1"],
   ["border-right-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right-color","1","1","1","18","4","1"],
   [":focus-visible","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:focus-visible","86","85","15.4","86","85","15.4"],
+  ["<if>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/if","137","Unavailable","27.3","137","Unavailable","27.3"],
 ];
