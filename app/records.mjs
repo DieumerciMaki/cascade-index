@@ -162,4 +162,5 @@ export const records = [
   ["border-inline-start","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start","69","41","12.1","69","41","12.2"],
   [":first-letter","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::first-letter","1","1","1","18","4","1"],
   ["<filter-function>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/filter-function","18","35","6","53","35","6"],
+  ["border-inline-start-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start-color","69","41","12.1","69","41","12.2"],
 ];
