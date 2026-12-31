@@ -8,4 +8,5 @@ export const records = [
   ["-webkit-text-fill-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/-webkit-text-fill-color","1","49","3","18","49","2"],
   [":active","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active","1","1","1","18","4","1"],
   ["@scope","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@scope","118","146","26.4","118","146","26.4"],
+  ["<abs>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/abs","138","118","15.4","138","118","15.4"],
 ];
