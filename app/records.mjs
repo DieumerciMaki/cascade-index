@@ -244,4 +244,5 @@ export const records = [
   ["<overflow>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/overflow_value","1","1","1","18","4","1"],
   ["column-rule-break","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-break","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
   ["column-rule-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-color","50","52","9","50","52","9"],
+  ["column-rule-inset","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
 ];
