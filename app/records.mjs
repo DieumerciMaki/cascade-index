@@ -95,4 +95,5 @@ export const records = [
   ["<calc-size>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/calc-size","129","Unavailable","Unavailable","129","Unavailable","Unavailable"],
   ["baseline-shift","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-shift","1","149","4","18","149","3.2"],
   ["baseline-source","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-source","111","115","Unavailable","111","115","Unavailable"],
+  ["block-size","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/block-size","57","41","12.1","57","41","12.2"],
 ];
