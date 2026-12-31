@@ -73,4 +73,5 @@ export const records = [
   ["background-attachment","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-attachment","1","1","1","18","4","3.2"],
   ["background-blend-mode","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-blend-mode","35","30","8","35","30","8"],
   [":checkmark","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::checkmark","133","Unavailable","27","133","Unavailable","27"],
+  ["@media","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@media","1","1","3","18","4","1"],
 ];
