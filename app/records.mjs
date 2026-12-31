@@ -41,4 +41,5 @@ export const records = [
   ["<angle-percentage>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/angle-percentage","2","3.6","4","18","4","3.2"],
   ["animation-duration","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-duration","43","16","9","43","16","9"],
   ["animation-fill-mode","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-fill-mode","43","16","9","43","16","9"],
+  ["animation-iteration-count","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-iteration-count","43","16","9","43","16","9"],
 ];
