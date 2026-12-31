@@ -233,4 +233,5 @@ export const records = [
   [":hover","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:hover","1","1","2","18","4","1"],
   ["<mod>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/mod","125","118","15.4","125","118","15.4"],
   ["color-interpolation-filters","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color-interpolation-filters","1","3","3","18","4","2"],
+  ["column-count","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-count","50","52","9","50","52","9"],
 ];
