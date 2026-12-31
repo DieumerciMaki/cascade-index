@@ -234,4 +234,5 @@ export const records = [
   ["<mod>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/mod","125","118","15.4","125","118","15.4"],
   ["color-interpolation-filters","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color-interpolation-filters","1","3","3","18","4","2"],
   ["column-count","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-count","50","52","9","50","52","9"],
+  ["column-fill","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-fill","50","52","9","50","52","9"],
 ];
