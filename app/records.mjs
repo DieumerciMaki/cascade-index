@@ -122,4 +122,5 @@ export const records = [
   ["border-block-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-style","87","66","14.1","87","66","14.5"],
   [":details-content","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::details-content","131","143","18.4","131","143","18.4"],
   ["<counter>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/counter","1","1","3","18","4","1"],
+  ["border-block-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-width","87","66","14.1","87","66","14.5"],
 ];
