@@ -190,4 +190,5 @@ export const records = [
   ["border-spacing","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-spacing","1","1","1","18","4","1"],
   ["border-start-end-radius","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-start-end-radius","89","66","15","89","66","15"],
   ["border-start-start-radius","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-start-start-radius","89","66","15","89","66","15"],
+  [":fullscreen","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:fullscreen","71","64","16.4","71","64","16.4 (partial)"],
 ];
