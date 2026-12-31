@@ -6,4 +6,5 @@ export const records = [
   ["color-scheme","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color-scheme","81","96","13","81","96","13"],
   ["content-visibility","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/content-visibility","85","125","18","85","125","18"],
   ["-webkit-text-fill-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/-webkit-text-fill-color","1","49","3","18","49","2"],
+  [":active","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active","1","1","1","18","4","1"],
 ];
