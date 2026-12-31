@@ -164,4 +164,5 @@ export const records = [
   ["<filter-function>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/filter-function","18","35","6","53","35","6"],
   ["border-inline-start-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start-color","69","41","12.1","69","41","12.2"],
   ["border-inline-start-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start-style","69","41","12.1","69","41","12.2"],
+  ["border-inline-start-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start-width","69","41","12.1","69","41","12.2"],
 ];
