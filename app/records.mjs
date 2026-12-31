@@ -258,4 +258,5 @@ export const records = [
   [":interest-target","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:interest-target","142","Unavailable","Unavailable","142","Unavailable","Unavailable"],
   ["<position>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/position_value","1","1","1","18","4","1"],
   ["column-rule-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-style","50","52","9","50","52","9"],
+  ["column-rule-visibility-items","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-visibility-items","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
 ];
