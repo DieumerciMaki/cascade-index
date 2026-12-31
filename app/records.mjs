@@ -179,4 +179,5 @@ export const records = [
   ["<hypot>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/hypot","120","118","15.4","120","118","15.4"],
   ["border-radius","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-radius","4","4","5","18","4","4.2"],
   ["border-right","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right","1","1","1","18","4","1"],
+  ["border-right-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right-color","1","1","1","18","4","1"],
 ];
