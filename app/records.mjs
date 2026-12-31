@@ -87,4 +87,5 @@ export const records = [
   [":class","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Class_selectors","1","1","1","18","4","1"],
   ["@page","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@page","2","19","18.2","18","19","18.2"],
   ["<calc-keyword>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/calc-keyword","99","108","15.4","99","108","15.4"],
+  ["background-position-y","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-position-y","1","49","1","18","49","1"],
 ];
