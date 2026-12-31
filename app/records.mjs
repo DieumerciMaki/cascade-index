@@ -175,4 +175,5 @@ export const records = [
   ["border-left-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left-color","1","1","1","18","4","1"],
   ["border-left-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left-style","1","1","1","18","14","1"],
   ["border-left-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left-width","1","1","1","18","4","1"],
+  [":focus","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:focus","1","1","1","18","4","1"],
 ];
