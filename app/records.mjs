@@ -252,4 +252,5 @@ export const records = [
   ["column-rule-inset-cap-start","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset-cap-start","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
   [":interest-source","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:interest-source","142","Unavailable","Unavailable","142","Unavailable","Unavailable"],
   ["<percentage>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/percentage","1","1","1","18","4","1"],
+  ["column-rule-inset-junction","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset-junction","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
 ];
