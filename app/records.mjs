@@ -261,4 +261,5 @@ export const records = [
   ["column-rule-visibility-items","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-visibility-items","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
   ["column-rule-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-width","50","52","9","50","52","9"],
   [":invalid","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:invalid","10","4","5","18","4","5"],
+  ["<pow>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/pow","120","118","15.4","120","118","15.4"],
 ];
