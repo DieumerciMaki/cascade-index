@@ -148,4 +148,5 @@ export const records = [
   [":file-selector-button","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::file-selector-button","89","82","14.1","89","82","14.5"],
   ["<easing-function>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/easing-function","4","4","3.1","18","4","2"],
   ["border-image-source","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-source","15","15","6","18","15","6"],
+  ["border-image-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-width","16","13","6","18","14","6"],
 ];
