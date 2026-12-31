@@ -97,4 +97,5 @@ export const records = [
   ["baseline-source","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-source","111","115","Unavailable","111","115","Unavailable"],
   ["block-size","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/block-size","57","41","12.1","57","41","12.2"],
   [":cue","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue","26","55","7","26","55","7"],
+  ["@property","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@property","85","128","16.4","85","128","16.4"],
 ];
