@@ -237,4 +237,5 @@ export const records = [
   ["column-fill","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-fill","50","52","9","50","52","9"],
   [":id","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/ID_selectors","1","1","1","18","4","1"],
   ["<number>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/number","1","1","1","18","4","1"],
+  ["column-gap","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-gap","1","1.5","3","18","4","2"],
 ];
