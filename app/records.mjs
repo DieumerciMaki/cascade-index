@@ -14,4 +14,5 @@ export const records = [
   ["-webkit-text-stroke-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/-webkit-text-stroke-width","1","49","3","18","49","2"],
   [":active-view-transition","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition","125","144","18","125","144","18"],
   ["@layer","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@layer","99","97","15.4","99","97","15.4"],
+  ["<acos>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/acos","111","108","15.4","111","108","15.4"],
 ];
