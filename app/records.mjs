@@ -174,4 +174,5 @@ export const records = [
   ["<gradient>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/gradient","26","3.6","7","26","4","7"],
   ["border-left-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left-color","1","1","1","18","4","1"],
   ["border-left-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left-style","1","1","1","18","14","1"],
+  ["border-left-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left-width","1","1","1","18","4","1"],
 ];
