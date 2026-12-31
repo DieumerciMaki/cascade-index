@@ -225,4 +225,5 @@ export const records = [
   ["caret-shape","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caret-shape","144","Unavailable","Unavailable","144","Unavailable","Unavailable"],
   ["clear","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clear","1","1","1","18","4","1"],
   ["clip-path","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clip-path","55","3.5","9.1","55","4","9.3"],
+  [":hostfunction","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host_function","54","63","10","54","63","10"],
 ];
