@@ -256,4 +256,5 @@ export const records = [
   ["column-rule-inset-junction-end","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset-junction-end","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
   ["column-rule-inset-junction-start","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset-junction-start","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
   [":interest-target","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:interest-target","142","Unavailable","Unavailable","142","Unavailable","Unavailable"],
+  ["<position>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/position_value","1","1","1","18","4","1"],
 ];
