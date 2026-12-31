@@ -50,4 +50,5 @@ export const records = [
   ["animation-range","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-range","115","159","26","115","159","26"],
   [":backdrop","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::backdrop","37","47","15.4","37","47","15.4"],
   ["@font-palette-values","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-palette-values","101","107","15.4","101","107","15.4"],
+  ["<atan>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/atan","111","108","15.4","111","108","15.4"],
 ];
