@@ -33,4 +33,5 @@ export const records = [
   [":any-link","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:any-link","65","50","9","65","50","9"],
   ["@custom-media","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@custom-media","Unavailable","See MDN","Unavailable","Unavailable","Unavailable","Unavailable"],
   ["<angle>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/angle","2","3.6","4","18","4","3.2"],
+  ["animation-composition","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-composition","112","115","16","112","115","16"],
 ];
