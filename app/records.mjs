@@ -119,4 +119,5 @@ export const records = [
   ["<cos>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/cos","111","108","15.4","111","108","15.4"],
   ["border-block-start-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-style","69","41","12.1","69","41","12.2"],
   ["border-block-start-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-width","69","41","12.1","69","41","12.2"],
+  ["border-block-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-style","87","66","14.1","87","66","14.5"],
 ];
