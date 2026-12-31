@@ -35,4 +35,5 @@ export const records = [
   ["<angle>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/angle","2","3.6","4","18","4","3.2"],
   ["animation-composition","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-composition","112","115","16","112","115","16"],
   ["animation-delay","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-delay","43","16","9","43","16","9"],
+  ["animation-direction","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-direction","43","16","9","43","16","9"],
 ];
