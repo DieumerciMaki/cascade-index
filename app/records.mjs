@@ -24,4 +24,5 @@ export const records = [
   ["align-self","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-self","29","20","9","29","20","9"],
   ["alignment-baseline","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/alignment-baseline","1","149","5.1","18","149","5"],
   ["all","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/all","37","27","9.1","37","27","9.3"],
+  [":after","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::after","1","1.5","4","18","4","3.2"],
 ];
