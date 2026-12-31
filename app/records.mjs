@@ -101,4 +101,5 @@ export const records = [
   ["<clamp>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/clamp","79","75","13.1","79","79","13.4"],
   ["border","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border","1","1","1","18","4","1"],
   ["border-block","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block","87","66","14.1","87","66","14.5"],
+  ["border-block-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-color","87","66","14.1","87","66","14.5"],
 ];
