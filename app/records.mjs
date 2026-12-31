@@ -36,4 +36,5 @@ export const records = [
   ["animation-composition","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-composition","112","115","16","112","115","16"],
   ["animation-delay","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-delay","43","16","9","43","16","9"],
   ["animation-direction","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-direction","43","16","9","43","16","9"],
+  [":attribute","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Attribute_selectors","1","1","3","18","4","1"],
 ];
