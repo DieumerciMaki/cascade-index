@@ -71,4 +71,5 @@ export const records = [
   ["<basic-shape>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape","37","54","10.1","37","54","10.3"],
   ["background","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background","1","1","1","18","4","1"],
   ["background-attachment","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-attachment","1","1","1","18","4","3.2"],
+  ["background-blend-mode","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-blend-mode","35","30","8","35","30","8"],
 ];
