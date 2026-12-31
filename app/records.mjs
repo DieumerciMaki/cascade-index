@@ -16,4 +16,5 @@ export const records = [
   ["@layer","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@layer","99","97","15.4","99","97","15.4"],
   ["<acos>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/acos","111","108","15.4","111","108","15.4"],
   ["accent-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/accent-color","93","92","26.2","93 (partial)","92","26.2"],
+  ["align-content","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-content","29","28","9","29","28","9"],
 ];
