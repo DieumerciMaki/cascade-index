@@ -12,4 +12,5 @@ export const records = [
   ["-webkit-text-stroke","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/-webkit-text-stroke","4","49","3","18","49","2"],
   ["-webkit-text-stroke-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/-webkit-text-stroke-color","1","49","3","18","49","2"],
   ["-webkit-text-stroke-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/-webkit-text-stroke-width","1","49","3","18","49","2"],
+  [":active-view-transition","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition","125","144","18","125","144","18"],
 ];
