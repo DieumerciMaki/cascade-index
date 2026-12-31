@@ -200,4 +200,5 @@ export const records = [
   ["border-top-left-radius","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-left-radius","4","4","5","18","4","4.2"],
   ["border-top-right-radius","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-right-radius","4","4","5","18","4","4.2"],
   ["border-top-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-style","1","1","1","18","4","1"],
+  [":grammar-error","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::grammar-error","121","Unavailable","17.4","121","Unavailable","17.4"],
 ];
