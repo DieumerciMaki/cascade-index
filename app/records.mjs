@@ -69,4 +69,5 @@ export const records = [
   [":checked","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:checked","1","1","3.1","18","4","2"],
   ["@keyframes","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@keyframes","43","16","9","43","16","9"],
   ["<basic-shape>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape","37","54","10.1","37","54","10.3"],
+  ["background","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background","1","1","1","18","4","1"],
 ];
