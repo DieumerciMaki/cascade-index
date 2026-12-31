@@ -65,4 +65,5 @@ export const records = [
   ["<attr>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/attr","2","1","3.1","18","4","2"],
   ["aspect-ratio","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/aspect-ratio","88","89","15","88","89","15"],
   ["backdrop-filter","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/backdrop-filter","76","103","18","76","103","18"],
+  ["backface-visibility","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/backface-visibility","36","16","15.4","36","16","15.4"],
 ];
