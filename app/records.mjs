@@ -15,4 +15,5 @@ export const records = [
   [":active-view-transition","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition","125","144","18","125","144","18"],
   ["@layer","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@layer","99","97","15.4","99","97","15.4"],
   ["<acos>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/acos","111","108","15.4","111","108","15.4"],
+  ["accent-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/accent-color","93","92","26.2","93 (partial)","92","26.2"],
 ];
