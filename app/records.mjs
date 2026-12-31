@@ -53,4 +53,5 @@ export const records = [
   ["<atan>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/atan","111","108","15.4","111","108","15.4"],
   ["animation-range-end","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-range-end","115","159","26","115","159","26"],
   ["animation-range-start","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-range-start","115","159","26","115","159","26"],
+  ["animation-timeline","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-timeline","115","159","26","115","159","26"],
 ];
