@@ -40,4 +40,5 @@ export const records = [
   ["@font-face","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face","1","3.5","3.1","18","4","2"],
   ["<angle-percentage>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/angle-percentage","2","3.6","4","18","4","3.2"],
   ["animation-duration","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-duration","43","16","9","43","16","9"],
+  ["animation-fill-mode","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-fill-mode","43","16","9","43","16","9"],
 ];
