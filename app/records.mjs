@@ -28,4 +28,5 @@ export const records = [
   ["@counter-style","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@counter-style","91","33","17","91","33","17"],
   ["<anchor-size>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/anchor-size","125","147","26","125","147","26"],
   ["anchor-name","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/anchor-name","125","147","26","125","147","26"],
+  ["anchor-scope","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/anchor-scope","131","147","26","131","147","26"],
 ];
