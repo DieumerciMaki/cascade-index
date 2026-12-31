@@ -99,4 +99,5 @@ export const records = [
   [":cue","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue","26","55","7","26","55","7"],
   ["@property","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@property","85","128","16.4","85","128","16.4"],
   ["<clamp>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/clamp","79","75","13.1","79","79","13.4"],
+  ["border","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border","1","1","1","18","4","1"],
 ];
