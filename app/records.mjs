@@ -77,4 +77,5 @@ export const records = [
   ["<blend-mode>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/blend-mode","35","30","8","59","54","8"],
   ["background-clip","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-clip","1","4","5","18","4","5"],
   ["background-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-color","1","1","1","18","4","1"],
+  ["background-image","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-image","1","1","1","18","4","1"],
 ];
