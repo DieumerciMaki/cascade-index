@@ -189,4 +189,5 @@ export const records = [
   ["<image>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/image","1","1","1","18","4","1"],
   ["border-spacing","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-spacing","1","1","1","18","4","1"],
   ["border-start-end-radius","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-start-end-radius","89","66","15","89","66","15"],
+  ["border-start-start-radius","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-start-start-radius","89","66","15","89","66","15"],
 ];
