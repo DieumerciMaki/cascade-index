@@ -67,4 +67,5 @@ export const records = [
   ["backdrop-filter","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/backdrop-filter","76","103","18","76","103","18"],
   ["backface-visibility","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/backface-visibility","36","16","15.4","36","16","15.4"],
   [":checked","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:checked","1","1","3.1","18","4","2"],
+  ["@keyframes","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@keyframes","43","16","9","43","16","9"],
 ];
