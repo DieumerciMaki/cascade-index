@@ -43,4 +43,5 @@ export const records = [
   ["animation-fill-mode","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-fill-mode","43","16","9","43","16","9"],
   ["animation-iteration-count","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-iteration-count","43","16","9","43","16","9"],
   [":autofill","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:autofill","110","86 (partial)","15","110","86 (partial)","15"],
+  ["@font-feature-values","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-feature-values","111","34","9.1","111","34","9.3"],
 ];
