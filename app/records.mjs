@@ -78,4 +78,5 @@ export const records = [
   ["background-clip","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-clip","1","4","5","18","4","5"],
   ["background-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-color","1","1","1","18","4","1"],
   ["background-image","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-image","1","1","1","18","4","1"],
+  [":child","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Child_combinator","1","1","1","18","4","1"],
 ];
