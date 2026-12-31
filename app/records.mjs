@@ -117,4 +117,5 @@ export const records = [
   [":descendant","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Descendant_combinator","1","1","1","18","4","1"],
   ["@view-transition","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@view-transition","126","162","18.2","126","162","18.2"],
   ["<cos>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/cos","111","108","15.4","111","108","15.4"],
+  ["border-block-start-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-style","69","41","12.1","69","41","12.2"],
 ];
