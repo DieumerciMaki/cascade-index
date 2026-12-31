@@ -224,4 +224,5 @@ export const records = [
   ["<max>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/max","79","75","11.1","79","79","11.3"],
   ["caret-shape","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caret-shape","144","Unavailable","Unavailable","144","Unavailable","Unavailable"],
   ["clear","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clear","1","1","1","18","4","1"],
+  ["clip-path","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clip-path","55","3.5","9.1","55","4","9.3"],
 ];
