@@ -18,4 +18,5 @@ export const records = [
   ["accent-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/accent-color","93","92","26.2","93 (partial)","92","26.2"],
   ["align-content","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-content","29","28","9","29","28","9"],
   ["align-items","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-items","29","20","9","29","20","9"],
+  [":active-view-transition-type","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition-type","125","147","18.2","125","147","18.2"],
 ];
