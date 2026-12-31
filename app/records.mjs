@@ -168,4 +168,5 @@ export const records = [
   [":first-line","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::first-line","1","1","1","18","4","1"],
   ["<flex>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/flex_value","29","40","10.1","29","40","10.3"],
   ["border-inline-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-style","87","66","14.1","87","66","14.5"],
+  ["border-inline-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-width","87","66","14.1","87","66","14.5"],
 ];
