@@ -204,4 +204,5 @@ export const records = [
   ["<length-percentage>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/length-percentage","1","1","1","18","4","1"],
   ["border-top-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-width","1","1","1","18","4","1"],
   ["border-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-width","1","1","1","18","4","3"],
+  ["bottom","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/bottom","1","1","1","18","4","1"],
 ];
