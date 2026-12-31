@@ -137,4 +137,5 @@ export const records = [
   ["border-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-color","1","1","1","18","4","1"],
   [":empty","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:empty","1","1","3.1","18","4","2"],
   ["<dimension>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/dimension","1","1","1","18","4","1"],
+  ["border-end-end-radius","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-end-end-radius","89","66","15","89","66","15"],
 ];
