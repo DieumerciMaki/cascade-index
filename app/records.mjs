@@ -4,4 +4,5 @@ export const records = [
   ["display","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/display","1","1","1","18","4","1"],
   ["grid-template-columns","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-template-columns","57","52","10.1","57","52","10.3"],
   ["color-scheme","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color-scheme","81","96","13","81","96","13"],
+  ["content-visibility","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/content-visibility","85","125","18","85","125","18"],
 ];
