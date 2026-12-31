@@ -84,4 +84,5 @@ export const records = [
   ["background-origin","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-origin","1","4","3","18","4","1"],
   ["background-position","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-position","1","1","1","18","4","1"],
   ["background-position-x","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-position-x","1","49","1","18","49","1"],
+  [":class","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Class_selectors","1","1","1","18","4","1"],
 ];
