@@ -246,4 +246,5 @@ export const records = [
   ["column-rule-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-color","50","52","9","50","52","9"],
   ["column-rule-inset","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
   [":indeterminate","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:indeterminate","1","2","3","18","4","1"],
+  ["<param>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/param","Unavailable","preview","Unavailable","Unavailable","Unavailable","Unavailable"],
 ];
