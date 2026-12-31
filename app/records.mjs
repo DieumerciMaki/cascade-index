@@ -20,4 +20,5 @@ export const records = [
   ["align-items","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-items","29","20","9","29","20","9"],
   [":active-view-transition-type","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition-type","125","147","18.2","125","147","18.2"],
   ["@charset","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@charset","2","1.5","4","18","4","4"],
+  ["<anchor>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/anchor","125","147","26","125","147","26"],
 ];
