@@ -185,4 +185,5 @@ export const records = [
   ["border-right-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right-style","1","1","1","18","14","1"],
   ["border-right-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right-width","1","1","1","18","4","1"],
   ["border-shape","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-shape","147","Unavailable","Unavailable","147","Unavailable","Unavailable"],
+  [":focus-within","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:focus-within","60","52","10.1","60","52","10.3"],
 ];
