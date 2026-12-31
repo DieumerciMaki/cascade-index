@@ -113,4 +113,5 @@ export const records = [
   ["<corner-shape-value>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/corner-shape-value","139","preview","27.3","139","Unavailable","27.3"],
   ["border-block-end-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end-width","69","41","12.1","69","41","12.2"],
   ["border-block-start","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start","69","41","12.1","69","41","12.2"],
+  ["border-block-start-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-color","69","41","12.1","69","41","12.2"],
 ];
