@@ -264,4 +264,5 @@ export const records = [
   ["<pow>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/pow","120","118","15.4","120","118","15.4"],
   ["column-span","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-span","50","71","9","50","79","9"],
   ["column-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-width","50","50","9","50","50","9"],
+  ["column-wrap","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-wrap","145","Unavailable","Unavailable","145","Unavailable","Unavailable"],
 ];
