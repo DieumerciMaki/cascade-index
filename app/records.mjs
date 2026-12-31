@@ -249,4 +249,5 @@ export const records = [
   ["<param>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/param","Unavailable","preview","Unavailable","Unavailable","Unavailable","Unavailable"],
   ["column-rule-inset-cap","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset-cap","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
   ["column-rule-inset-cap-end","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset-cap-end","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
+  ["column-rule-inset-cap-start","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset-cap-start","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
 ];
