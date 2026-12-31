@@ -46,4 +46,5 @@ export const records = [
   ["@font-feature-values","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-feature-values","111","34","9.1","111","34","9.3"],
   ["<asin>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/asin","111","108","15.4","111","108","15.4"],
   ["animation-name","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-name","43","16","9","43","16","9"],
+  ["animation-play-state","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-play-state","43","16","9","43","16","9"],
 ];
