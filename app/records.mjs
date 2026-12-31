@@ -48,4 +48,5 @@ export const records = [
   ["animation-name","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-name","43","16","9","43","16","9"],
   ["animation-play-state","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-play-state","43","16","9","43","16","9"],
   ["animation-range","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-range","115","159","26","115","159","26"],
+  [":backdrop","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::backdrop","37","47","15.4","37","47","15.4"],
 ];
