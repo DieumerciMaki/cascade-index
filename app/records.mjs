@@ -268,4 +268,5 @@ export const records = [
   [":is","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:is","88","78","14","88","79","14"],
   ["<progress>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/progress","138","155","26","138","155","26"],
   ["columns","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/columns","50","52","9","50","52","9"],
+  ["contain","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain","52","69","15.4","52","79","15.4"],
 ];
