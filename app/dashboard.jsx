@@ -14,6 +14,7 @@ export default function Dashboard() {
  const [property,setProperty] = useState("display");
  const [value,setValue] = useState("grid");
  const [native,setNative] = useState("");
+ const [sample,setSample] = useState("declaration");
  const needle=term.trim().toLowerCase();
  const matches=records.filter(([name,kind])=>name.toLowerCase().includes(needle)&&(!type||type===kind));
  const size=24;
@@ -37,13 +38,15 @@ export default function Dashboard() {
        <span>Page {page+1} of {pages}</span><button disabled={page+1>=pages} onClick={()=>setPage(page+1)}>Next</button></div>}
    </section>
    <section className="panel" aria-labelledby="check">
-     <h2 id="check">Try a declaration</h2>
+     <h2 id="check">Check syntax in this browser</h2>
      <form className="toolbar" style={{marginTop:16}} onSubmit={e=>{
        e.preventDefault();
-       setNative(CSS.supports(property.trim(),value.trim())?"This browser accepts that declaration.":"This browser does not accept that declaration.");
+       const accepts = sample === "selector" ? CSS.supports("selector("+value.trim()+")") : CSS.supports(property.trim(),value.trim());
+       setNative((accepts ? "This browser accepts that " : "This browser does not accept that ") + sample + ".");
      }}>
-       <label className="grow">Property<input required value={property} onChange={e=>{setProperty(e.target.value);setNative("");}}/></label>
-       <label className="grow">Value<input required value={value} onChange={e=>{setValue(e.target.value);setNative("");}}/></label>
+       <label>Check type<select value={sample} onChange={e=>{setSample(e.target.value);setValue(e.target.value==="selector"?":has(img)":"grid");setNative("");}}><option value="declaration">Declaration</option><option value="selector">Selector</option></select></label>
+       {sample==="declaration" && <label className="grow">Property<input required value={property} onChange={e=>{setProperty(e.target.value);setNative("");}}/></label>}
+       <label className="grow">{sample==="selector"?"Selector":"Value"}<input required value={value} onChange={e=>{setValue(e.target.value);setNative("");}}/></label>
        <button className="primary" type="submit">Check syntax</button>
      </form>
      <p className="result" role="status">{native || "This checks supported syntax in your browser. Rendering can still vary."}</p>
