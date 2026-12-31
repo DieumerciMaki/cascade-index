@@ -92,4 +92,5 @@ export const records = [
   ["background-size","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-size","3","4","5","18","4","4.2"],
   [":column","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::column","135","Unavailable","Unavailable","135","Unavailable","Unavailable"],
   ["@position-try","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@position-try","125","147","26","125","147","26"],
+  ["<calc-size>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/calc-size","129","Unavailable","Unavailable","129","Unavailable","Unavailable"],
 ];
