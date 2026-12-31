@@ -94,4 +94,5 @@ export const records = [
   ["@position-try","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@position-try","125","147","26","125","147","26"],
   ["<calc-size>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/calc-size","129","Unavailable","Unavailable","129","Unavailable","Unavailable"],
   ["baseline-shift","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-shift","1","149","4","18","149","3.2"],
+  ["baseline-source","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-source","111","115","Unavailable","111","115","Unavailable"],
 ];
