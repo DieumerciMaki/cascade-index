@@ -159,4 +159,5 @@ export const records = [
   ["<exp>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/exp","120","118","15.4","120","118","15.4"],
   ["border-inline-end-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end-style","69","41","12.1","69","41","12.2"],
   ["border-inline-end-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end-width","69","41","12.1","69","41","12.2"],
+  ["border-inline-start","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start","69","41","12.1","69","41","12.2"],
 ];
