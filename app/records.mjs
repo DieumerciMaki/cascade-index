@@ -235,4 +235,5 @@ export const records = [
   ["color-interpolation-filters","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color-interpolation-filters","1","3","3","18","4","2"],
   ["column-count","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-count","50","52","9","50","52","9"],
   ["column-fill","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-fill","50","52","9","50","52","9"],
+  [":id","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/ID_selectors","1","1","1","18","4","1"],
 ];
