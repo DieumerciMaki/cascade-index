@@ -149,4 +149,5 @@ export const records = [
   ["<easing-function>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/easing-function","4","4","3.1","18","4","2"],
   ["border-image-source","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-source","15","15","6","18","15","6"],
   ["border-image-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-width","16","13","6","18","14","6"],
+  ["border-inline","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline","87","66","14.1","87","66","14.5"],
 ];
