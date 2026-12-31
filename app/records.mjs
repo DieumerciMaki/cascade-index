@@ -254,4 +254,5 @@ export const records = [
   ["<percentage>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/percentage","1","1","1","18","4","1"],
   ["column-rule-inset-junction","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset-junction","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
   ["column-rule-inset-junction-end","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset-junction-end","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
+  ["column-rule-inset-junction-start","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset-junction-start","149","Unavailable","Unavailable","149","Unavailable","Unavailable"],
 ];
