@@ -266,4 +266,5 @@ export const records = [
   ["column-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-width","50","50","9","50","50","9"],
   ["column-wrap","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-wrap","145","Unavailable","Unavailable","145","Unavailable","Unavailable"],
   [":is","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:is","88","78","14","88","79","14"],
+  ["<progress>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/progress","138","155","26","138","155","26"],
 ];
