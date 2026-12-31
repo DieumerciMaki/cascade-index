@@ -39,4 +39,5 @@ export const records = [
   [":attribute","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Attribute_selectors","1","1","3","18","4","1"],
   ["@font-face","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face","1","3.5","3.1","18","4","2"],
   ["<angle-percentage>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/angle-percentage","2","3.6","4","18","4","3.2"],
+  ["animation-duration","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-duration","43","16","9","43","16","9"],
 ];
