@@ -196,4 +196,5 @@ export const records = [
   ["border-top","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top","1","1","1","18","4","1"],
   ["border-top-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-color","1","1","1","18","4","1"],
   [":future","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:future","23","Unavailable","7","25","Unavailable","7"],
+  ["<length>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/length","1","1","1","18","4","1"],
 ];
