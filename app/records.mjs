@@ -270,4 +270,5 @@ export const records = [
   ["columns","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/columns","50","52","9","50","52","9"],
   ["contain","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain","52","69","15.4","52","79","15.4"],
   ["contain-intrinsic-block-size","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-block-size","95","107","17","95","107","17"],
+  [":lang","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:lang","1","1","3.1","18","4","2"],
 ];
