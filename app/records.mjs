@@ -64,4 +64,5 @@ export const records = [
   ["@import","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@import","1","1","1","18","4","1"],
   ["<attr>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/attr","2","1","3.1","18","4","2"],
   ["aspect-ratio","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/aspect-ratio","88","89","15","88","89","15"],
+  ["backdrop-filter","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/backdrop-filter","76","103","18","76","103","18"],
 ];
