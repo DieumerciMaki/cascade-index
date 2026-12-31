@@ -60,4 +60,5 @@ export const records = [
   ["animation-timing-function","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-timing-function","43","16","9","43","16","9"],
   ["animation-trigger","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-trigger","146","Unavailable","Unavailable","146","Unavailable","Unavailable"],
   ["appearance","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/appearance","84","80","15.4","84","80","15.4"],
+  [":buffering","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:buffering","158","150","15.4","158","150","15.4"],
 ];
