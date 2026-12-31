@@ -107,4 +107,5 @@ export const records = [
   ["<color>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/color_value","1","1","1","18","4","1"],
   ["border-block-end","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end","69","41","12.1","69","41","12.2"],
   ["border-block-end-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end-color","69","41","12.1","69","41","12.2"],
+  ["border-block-end-style","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end-style","69","41","12.1","69","41","12.2"],
 ];
