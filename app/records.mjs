@@ -215,4 +215,5 @@ export const records = [
   ["break-after","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-after","50","65","10","50","65","10"],
   ["break-before","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-before","50","65","10","50","65","10"],
   ["break-inside","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-inside","50","65","10","50","65","10"],
+  [":highlight","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::highlight","105","149","17.2","105","149","17.2"],
 ];
