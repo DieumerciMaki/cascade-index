@@ -142,4 +142,5 @@ export const records = [
   ["border-image","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image","16","15","6","18","15","6"],
   [":enabled","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:enabled","1","1","3.1","18","4","2"],
   ["<dynamic-range-limit-mix>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/dynamic-range-limit-mix","136","Unavailable","Unavailable","136","Unavailable","Unavailable"],
+  ["border-image-outset","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-outset","15","15","6","18","15","6"],
 ];
