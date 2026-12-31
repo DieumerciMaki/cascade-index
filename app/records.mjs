@@ -214,4 +214,5 @@ export const records = [
   ["<line-width>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/line-width","1","1","1","18","4","3"],
   ["break-after","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-after","50","65","10","50","65","10"],
   ["break-before","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-before","50","65","10","50","65","10"],
+  ["break-inside","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-inside","50","65","10","50","65","10"],
 ];
