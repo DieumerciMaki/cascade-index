@@ -227,4 +227,5 @@ export const records = [
   ["clip-path","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clip-path","55","3.5","9.1","55","4","9.3"],
   [":hostfunction","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host_function","54","63","10","54","63","10"],
   ["<min>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/min","79","75","11.1","79","79","11.3"],
+  ["clip-rule","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clip-rule","≤15","3.5","≤5","18","4","≤4.2"],
 ];
