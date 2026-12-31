@@ -1,0 +1,6 @@
+export const records = [
+  ["@container","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@container","105","110","16","105","110","16"],
+  [":has","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has","105","121","15.4","105","121","15.4"],
+  ["display","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/display","1","1","1","18","4","1"],
+  ["grid-template-columns","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-template-columns","57","52","10.1","57","52","10.3"],
+];
