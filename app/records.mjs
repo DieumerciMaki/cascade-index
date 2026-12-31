@@ -115,4 +115,5 @@ export const records = [
   ["border-block-start","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start","69","41","12.1","69","41","12.2"],
   ["border-block-start-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-color","69","41","12.1","69","41","12.2"],
   [":descendant","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Descendant_combinator","1","1","1","18","4","1"],
+  ["@view-transition","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@view-transition","126","162","18.2","126","162","18.2"],
 ];
