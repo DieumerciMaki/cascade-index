@@ -135,4 +135,5 @@ export const records = [
   ["border-bottom-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom-width","1","1","1","18","4","1"],
   ["border-collapse","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-collapse","1","1","1.1","18","4","1"],
   ["border-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-color","1","1","1","18","4","1"],
+  [":empty","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:empty","1","1","3.1","18","4","2"],
 ];
