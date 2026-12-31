@@ -208,4 +208,5 @@ export const records = [
   [":has-slotted","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has-slotted","Unavailable","136","Unavailable","Unavailable","136","Unavailable"],
   ["<line-style>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/line-style","1","1","1","18","4","3"],
   ["box-decoration-break","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-decoration-break","130","32","See MDN","130","32","See MDN"],
+  ["box-shadow","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-shadow","10","4","5.1","18","4","5"],
 ];
