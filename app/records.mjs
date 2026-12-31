@@ -23,4 +23,5 @@ export const records = [
   ["<anchor>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/anchor","125","147","26","125","147","26"],
   ["align-self","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-self","29","20","9","29","20","9"],
   ["alignment-baseline","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/alignment-baseline","1","149","5.1","18","149","5"],
+  ["all","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/all","37","27","9.1","37","27","9.3"],
 ];
