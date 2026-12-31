@@ -223,4 +223,5 @@ export const records = [
   [":host","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host","54","63","10","54","63","10"],
   ["<max>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/max","79","75","11.1","79","79","11.3"],
   ["caret-shape","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caret-shape","144","Unavailable","Unavailable","144","Unavailable","Unavailable"],
+  ["clear","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clear","1","1","1","18","4","1"],
 ];
