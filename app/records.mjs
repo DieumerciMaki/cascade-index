@@ -83,4 +83,5 @@ export const records = [
   ["<calc>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/calc","26","16","7","28","16","7"],
   ["background-origin","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-origin","1","4","3","18","4","1"],
   ["background-position","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-position","1","1","1","18","4","1"],
+  ["background-position-x","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-position-x","1","49","1","18","49","1"],
 ];
