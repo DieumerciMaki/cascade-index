@@ -232,4 +232,5 @@ export const records = [
   ["color-interpolation","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color-interpolation","1","3","4","18","4","3.2"],
   [":hover","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:hover","1","1","2","18","4","1"],
   ["<mod>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/mod","125","118","15.4","125","118","15.4"],
+  ["color-interpolation-filters","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color-interpolation-filters","1","3","3","18","4","2"],
 ];
