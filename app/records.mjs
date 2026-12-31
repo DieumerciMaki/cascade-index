@@ -42,4 +42,5 @@ export const records = [
   ["animation-duration","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-duration","43","16","9","43","16","9"],
   ["animation-fill-mode","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-fill-mode","43","16","9","43","16","9"],
   ["animation-iteration-count","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-iteration-count","43","16","9","43","16","9"],
+  [":autofill","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:autofill","110","86 (partial)","15","110","86 (partial)","15"],
 ];
