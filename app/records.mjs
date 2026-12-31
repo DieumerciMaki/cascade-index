@@ -134,4 +134,5 @@ export const records = [
   ["<dashed-function>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/dashed-function","139","Unavailable","27.3","139","Unavailable","27.3"],
   ["border-bottom-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom-width","1","1","1","18","4","1"],
   ["border-collapse","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-collapse","1","1","1.1","18","4","1"],
+  ["border-color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-color","1","1","1","18","4","1"],
 ];
