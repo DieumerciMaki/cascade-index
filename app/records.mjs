@@ -206,4 +206,5 @@ export const records = [
   ["border-width","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-width","1","1","1","18","4","3"],
   ["bottom","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/bottom","1","1","1","18","4","1"],
   [":has-slotted","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has-slotted","Unavailable","136","Unavailable","Unavailable","136","Unavailable"],
+  ["<line-style>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/line-style","1","1","1","18","4","3"],
 ];
