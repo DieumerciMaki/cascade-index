@@ -230,4 +230,5 @@ export const records = [
   ["clip-rule","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clip-rule","≤15","3.5","≤5","18","4","≤4.2"],
   ["color","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color","1","1","1","18","4","1"],
   ["color-interpolation","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color-interpolation","1","3","4","18","4","3.2"],
+  [":hover","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:hover","1","1","2","18","4","1"],
 ];
