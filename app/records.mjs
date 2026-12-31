@@ -213,4 +213,5 @@ export const records = [
   [":heading","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:heading","Unavailable","162","27","Unavailable","162","27"],
   ["<line-width>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/line-width","1","1","1","18","4","3"],
   ["break-after","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-after","50","65","10","50","65","10"],
+  ["break-before","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-before","50","65","10","50","65","10"],
 ];
