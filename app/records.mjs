@@ -26,4 +26,5 @@ export const records = [
   ["all","Property","https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/all","37","27","9.1","37","27","9.3"],
   [":after","Selector","https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::after","1","1.5","4","18","4","3.2"],
   ["@counter-style","At-rule","https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@counter-style","91","33","17","91","33","17"],
+  ["<anchor-size>","Value type","https://developer.mozilla.org/docs/Web/CSS/Reference/Values/anchor-size","125","147","26","125","147","26"],
 ];
